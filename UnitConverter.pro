@@ -16,7 +16,8 @@ SOURCES += \
 HEADERS += \
     Converter.h \
     converterregistry.h \
-    meterstocm.h
+    meterstocm.h \
+    converters/MetersToFeet.h
 
 FORMS +=
 
