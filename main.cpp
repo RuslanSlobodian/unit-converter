@@ -1,5 +1,5 @@
 #include <QtWidgets>
-#include "ConverterRegistry.h"
+#include "converterregistry.h"
 
 int main(int argc, char* argv[]) {
     QApplication app(argc, argv);

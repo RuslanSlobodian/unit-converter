@@ -1,8 +1,7 @@
 #include "converters/KgToPounds.h"
 #include "converterregistry.h"
 
-#include "ConverterRegistry.h"
-#include "MetersToCm.h"
+#include "meterstocm.h"
 // підключайте свої класи тут
 
 std::vector<std::unique_ptr<Converter>> createConverters() {
