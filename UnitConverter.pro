@@ -16,6 +16,7 @@ SOURCES += \
 HEADERS += \
     Converter.h \
     converterregistry.h \
+    converters/HectaresToAcres.h \
     meterstocm.h
 
 FORMS +=
