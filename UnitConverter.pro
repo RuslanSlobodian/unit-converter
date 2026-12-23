@@ -16,6 +16,7 @@ SOURCES += \
 HEADERS += \
     Converter.h \
     converterregistry.h \
+    converters/CelsiusToFahrenheit.h \
     meterstocm.h
 
 FORMS +=
