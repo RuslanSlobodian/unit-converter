@@ -10,3 +10,5 @@
 - Конвертація одиниць площі (акри / acres)
 
 - Автор: Ivanko222, HectaresToAcres
+
+- Ivanko222, HectaresToAcres
