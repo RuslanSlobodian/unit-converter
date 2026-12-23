@@ -16,6 +16,7 @@ SOURCES += \
 HEADERS += \
     Converter.h \
     converterregistry.h \
+    litertogallons.h \
     meterstocm.h
 
 FORMS +=
