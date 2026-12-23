@@ -15,6 +15,7 @@ SOURCES += \
 
 HEADERS += \
     Converter.h \
+    converters/KgToPounds.h \
     converterregistry.h \
     meterstocm.h
 
